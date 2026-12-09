@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.bak
+*.log
+worlds/.*
+.sim_check_mixed.log
+site/.build.log
+controllers/mcp_bridge/
+controllers/mcp_robot/
+.DS_Store
+site/
